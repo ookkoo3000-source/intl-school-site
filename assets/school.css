@@ -267,3 +267,8 @@
   .adm-tests{grid-template-columns:1fr}
   .rel{grid-template-columns:1fr}
 }
+
+/* mobile overflow fix (2026-12-29) */
+.results>*,.results{min-width:0}
+.results .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:760px){.results{grid-template-columns:minmax(0,1fr)}}
