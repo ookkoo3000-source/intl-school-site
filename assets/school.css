@@ -272,3 +272,8 @@
 .results>*,.results{min-width:0}
 .results .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media (max-width:760px){.results{grid-template-columns:minmax(0,1fr)}}
+
+/* division block overflow fix (2026-12-29) */
+.div-block>*{min-width:0}
+.table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:760px){.div-block{grid-template-columns:minmax(0,1fr)}}
