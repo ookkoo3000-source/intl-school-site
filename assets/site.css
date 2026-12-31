@@ -643,3 +643,8 @@ html,body{overflow-x:clip}
   .brand{font-size:1rem}
   .header-cta .btn{padding:8px 11px;font-size:.84rem}
 }
+
+/* kakao header link (2026-12-31) */
+.header-kakao::before{background:#3c1e1e;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7L5.8 21l4-2.6c.7.1 1.4.2 2.2.2 5.5 0 10-3.6 10-8s-4.5-7.6-10-7.6z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7L5.8 21l4-2.6c.7.1 1.4.2 2.2.2 5.5 0 10-3.6 10-8s-4.5-7.6-10-7.6z'/%3E%3C/svg%3E") center/contain no-repeat}
+.header-kakao{background:#FEE500;color:#3c1e1e;padding:8px 14px;border-radius:999px}
+.header-kakao:hover{color:#3c1e1e;filter:brightness(.96)}
