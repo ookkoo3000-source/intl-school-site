@@ -29,6 +29,64 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="stylesheet" href="assets/site.css?v=7">
+<style>
+/* School finder — inline so it renders regardless of external CSS cache */
+.finder{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(26px,4vw,44px);box-shadow:0 20px 50px rgba(18,58,46,.08)}
+.finder>.eyebrow{margin-bottom:14px}
+.finder>h2{margin-bottom:10px;font-size:clamp(1.5rem, 1.1rem + 1.6vw, 2rem)}
+.finder .finder-desc{color:var(--muted);font-size:1rem;max-width:58ch;line-height:1.75;margin-bottom:26px}
+.finder-tabs{display:inline-flex;gap:4px;margin-bottom:16px;background:var(--paper-2);border:1px solid var(--line);border-radius:100px;padding:4px}
+.finder-tab{border:none;background:none;color:var(--muted);font-weight:600;font-family:inherit;
+  padding:10px 20px;border-radius:100px;cursor:pointer;font-size:.9rem;transition:all .2s;white-space:nowrap}
+.finder-tab:hover{color:var(--green-deep)}
+.finder-tab.active{background:var(--green);color:var(--paper);box-shadow:0 2px 8px rgba(18,58,46,.2)}
+.finder-search{position:relative}
+.finder-search::before{content:"";position:absolute;left:20px;top:50%;transform:translateY(-50%);width:20px;height:20px;
+  background:var(--brass);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M21 21l-4.3-4.3'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M21 21l-4.3-4.3'/%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none}
+.finder-search input{width:100%;padding:17px 20px 17px 52px;border:1.5px solid var(--line);border-radius:12px;
+  background:var(--white);font-family:inherit;font-size:1.02rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;box-shadow:0 6px 18px rgba(18,58,46,.05)}
+.finder-search input::placeholder{color:#9aa39c}
+.finder-search input:focus{outline:none;border-color:var(--green-mid);box-shadow:0 0 0 4px var(--green-soft)}
+.finder-results{margin-top:10px;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:none;max-height:360px;overflow-y:auto;background:var(--white);box-shadow:0 12px 30px rgba(18,58,46,.1)}
+.finder-results.show{display:block}
+.finder-results button{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--line);
+  padding:14px 18px;font-family:inherit;font-size:.94rem;color:var(--ink);cursor:pointer;line-height:1.5}
+.finder-results button:last-child{border-bottom:none}
+.finder-results button:hover{background:var(--green-soft)}
+.finder-results button b{color:var(--brass);font-weight:700;margin-right:2px}
+.finder-results a.fr-page{display:block;border-bottom:1px solid var(--line);padding:15px 16px;font-size:.95rem;line-height:1.55;color:var(--ink);text-decoration:none}
+.finder-results a.fr-page:last-child{border-bottom:none}
+.finder-results a.fr-page:hover{background:var(--green-soft)}
+.finder-results a.fr-page b{color:var(--brass);font-weight:700;margin-right:2px}
+.finder-results .fr-go{float:right;color:var(--green);font-weight:600;font-size:.85rem;white-space:nowrap;margin-left:10px}
+.finder-results .fr-none{padding:16px 18px;color:var(--muted);font-size:.92rem;line-height:1.6}
+.fr-tag{display:inline-block;background:var(--brass-ghost);color:#6b5324;font-size:.68rem;font-weight:700;
+  padding:2px 8px;border-radius:100px;vertical-align:middle;margin-left:6px}
+.finder-detail{margin-top:20px;border:1px solid var(--brass-light);border-radius:12px;background:var(--cream);padding:clamp(20px,3vw,30px);display:none}
+.finder-detail.show{display:block;animation:fdIn .3s ease}
+@keyframes fdIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.finder-detail h3{font-size:1.25rem;margin-bottom:5px}
+.finder-detail .fd-meta{color:var(--brass);font-size:.86rem;font-weight:600;margin-bottom:14px}
+.finder-detail .fd-block{margin-top:16px}
+.finder-detail .fd-block b{display:block;color:var(--green-deep);font-family:var(--serif);font-weight:700;font-size:1rem;margin-bottom:5px}
+.finder-detail .fd-block p{color:var(--muted);font-size:.93rem;line-height:1.8}
+.finder-detail .fd-cta{display:inline-flex;margin-top:22px;background:var(--brass);color:#241a08;font-weight:700;
+  padding:13px 26px;border-radius:10px;font-size:.94rem;transition:background .2s}
+.finder-detail .fd-cta:hover{background:var(--brass-light)}
+@media (max-width:600px){
+  .finder{padding:22px 18px}
+  .finder-tabs{display:flex;width:100%}
+  .finder-tab{flex:1;padding:12px 6px;font-size:.85rem}
+  .finder .finder-desc{font-size:.95rem;margin-bottom:20px}
+  .finder-search input{font-size:1rem;padding:15px 16px 15px 46px}
+  .finder-search::before{left:16px;width:18px;height:18px}
+  .finder-results button{padding:15px 16px;font-size:.95rem;line-height:1.55}
+  .finder-detail{padding:20px 18px}
+  .finder-detail .fd-block p{font-size:.95rem;line-height:1.8}
+  .finder-detail .fd-cta{width:100%;justify-content:center;padding:14px}
+}
+</style>
 </head>
 <body>
 
@@ -111,6 +169,27 @@
     <span>IB Diploma</span><span>Advanced Placement</span><span>IGCSE · A-Level</span><span>NLCS Jeju</span><span>Branksome Hall Asia</span><span>Chadwick Songdo</span><span>Dwight Seoul</span><span>KIS</span><span>SFS · YISS</span><span>SJA Jeju</span><span>iTEP SLATE</span><span>SSAT · SAT</span>
   </div>
 </div>
+
+<!-- ============ SCHOOL FINDER ============ -->
+<section class="section section--tight" id="school-finder">
+  <div class="wrap">
+    <div class="finder" id="finder">
+      <span class="eyebrow">School Finder</span>
+      <h2>우리 아이 국제학교 찾기</h2>
+      <p class="finder-desc">학교를 검색·선택하면 학교 특징과 수학·영어 준비법, 입학 준비법(iTEP SLATE·SSAT 등 입학 영어시험 대비 포함)을 안내해 드립니다.</p>
+      <div class="finder-tabs">
+        <button type="button" class="finder-tab active" data-tab="kr">🇰🇷 한국 국제학교</button>
+        <button type="button" class="finder-tab" data-tab="intl">🌏 해외 국제학교 (주재원)</button>
+      </div>
+      <div class="finder-search">
+        <input type="text" id="finderInput" autocomplete="off" placeholder="지역·학교 검색  (예: 서울, 송도, 대전외국인학교)">
+      </div>
+      <div class="finder-results" id="finderResults"></div>
+      <div class="finder-detail" id="finderDetail"></div>
+      <p style="margin-top:18px;font-size:.92rem"><a href="schools.html" style="color:var(--green);font-weight:600">관리 학교 전체 목록 보기 →</a></p>
+    </div>
+  </div>
+</section>
 
 <!-- ============ WHY ============ -->
 <section class="section">
@@ -503,6 +582,7 @@
   <a href="https://open.kakao.com/o/sX9no5Ki" target="_blank" rel="noopener" class="fc-kakao" aria-label="카카오톡 상담">카톡</a>
 </div>
 
+<script src="assets/schools.js?v=5"></script>
 <script src="assets/site.js?v=6"></script>
 <script src="assets/entry-popup.js?v=1"></script>
 </body>
