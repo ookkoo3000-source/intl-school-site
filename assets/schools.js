@@ -3,36 +3,36 @@
 "use strict";
 
 var KR_SCHOOLS=[
-{n:"서울외국인학교 (Seoul Foreign School, SFS)",r:"서울 서대문구",c:"IB Continuum·영국식(2트랙)",g:"journal-sfs-two-tracks.html"},
-{n:"서울국제학교 (Seoul International School, SIS)",r:"경기 성남 수정구 (분당 인근)",c:"미국식·AP",g:"journal-sis-ap-course-selection.html"},
-{n:"한국외국인학교 서울캠퍼스 (Korea International School Seoul, KIS Seoul)",r:"서울 강남 개포",c:"미국식·초등전용",g:"journal-kis-seoul-elementary-admission.html"},
-{n:"한국외국인학교 판교캠퍼스 (Korea International School Pangyo, KIS Pangyo)",r:"경기 성남 분당구 판교",c:"미국식·AP",g:"journal-kis-pangyo-admission.html"},
-{n:"용산국제학교 (Yongsan International School of Seoul, YISS)",r:"서울 한남",c:"미국식·AP",g:"journal-yiss-admission-waitpool.html"},
-{n:"덜위치칼리지 서울 (Dulwich College Seoul)",r:"서울 서초",c:"영국계·IGCSE(Y10-11)·IB DP(Y12-13)",g:"journal-dulwich-seoul-alevel.html"},
-{n:"드와이트 외국인학교 (Dwight School Seoul)",r:"서울 강서",c:"IB(PYP·MYP·DP)",g:"journal-dwight-seoul-ib-continuum.html"},
-{n:"아시아퍼시픽국제외국인학교 (Asia Pacific International School, APIS)",r:"서울 노원",c:"미국식·PBL",g:"journal-apis-admission-eligibility.html"},
-{n:"한국켄트외국인학교 (Korea Kent Foreign School, KKFS)",r:"서울 광진",c:"미국식",g:"journal-kkfs-admission-checklist.html"},
-{n:"글로벌선진학교 (Global Vision Christian School, GVCS)",r:"충북 음성·경북 문경",c:"미국식 기숙"},
-{n:"채드윅 송도국제학교 (Chadwick International)",r:"인천 송도",c:"IB",g:"journal-chadwick-admission-prep.html"},
-{n:"청라달튼외국인학교 (Cheongna Dalton School)",r:"인천 청라",c:"미국식·AP"},
-{n:"경기수원외국인학교 (Gyeonggi Suwon International School, GSIS)",r:"경기 수원",c:"IB(PYP·MYP·DP)",g:"journal-gsis-admission-test.html"},
-{n:"대전외국인학교 (Taejon Christian International School, TCIS)",r:"대전",c:"IB(PYP·MYP·DP)",g:"journal-tcis-math-myp-dp.html"},
-{n:"NLCS 제주 (North London Collegiate School Jeju)",r:"제주 영어교육도시",c:"영국계·IGCSE(Y10-11)·IB DP(Y12-13)",g:"journal-nlcs-jeju-alevel-math.html"},
-{n:"브랭섬홀아시아 (Branksome Hall Asia, BHA)",r:"제주 영어교육도시",c:"IB",g:"journal-bha-ib-math-aa-ai.html"},
-{n:"한국국제학교 제주 (Korea International School Jeju, KIS Jeju)",r:"제주 영어교육도시",c:"미국식·AP",g:"journal-kis-jeju-admission.html"},
-{n:"세인트존스베리아카데미 제주 (St. Johnsbury Academy Jeju, SJA)",r:"제주 영어교육도시",c:"미국식"},
-{n:"부산외국인학교 (Busan Foreign School, BFS)",r:"부산 해운대",c:"미국식·AP",g:"journal-bfs-admission-priority.html"},
-{n:"부산국제외국인학교 (Busan International Foreign School, BIFS)",r:"부산 기장",c:"IB"},
-{n:"대구국제학교 (Daegu International School, DIS)",r:"대구",c:"미국식·AP",g:"journal-dis-daegu-admission.html"},
-{n:"광주외국인학교 (Gwangju International School, GIS)",r:"광주",c:"미국식",g:"journal-gis-admission-rd-zone.html"},
+{p:"school-sfs-seoul.html",n:"서울외국인학교 (Seoul Foreign School, SFS)",r:"서울 서대문구",c:"IB Continuum·영국식(2트랙)",g:"journal-sfs-two-tracks.html"},
+{p:"school-sis-seongnam.html",n:"서울국제학교 (Seoul International School, SIS)",r:"경기 성남 수정구 (분당 인근)",c:"미국식·AP",g:"journal-sis-ap-course-selection.html"},
+{p:"school-kis-seoul.html",n:"한국외국인학교 서울캠퍼스 (Korea International School Seoul, KIS Seoul)",r:"서울 강남 개포",c:"미국식·초등전용",g:"journal-kis-seoul-elementary-admission.html"},
+{p:"school-kis-pangyo.html",n:"한국외국인학교 판교캠퍼스 (Korea International School Pangyo, KIS Pangyo)",r:"경기 성남 분당구 판교",c:"미국식·AP",g:"journal-kis-pangyo-admission.html"},
+{p:"school-yiss-seoul.html",n:"용산국제학교 (Yongsan International School of Seoul, YISS)",r:"서울 한남",c:"미국식·AP",g:"journal-yiss-admission-waitpool.html"},
+{p:"school-dulwich-seoul.html",n:"덜위치칼리지 서울 (Dulwich College Seoul)",r:"서울 서초",c:"영국계·IGCSE(Y10-11)·IB DP(Y12-13)",g:"journal-dulwich-seoul-alevel.html"},
+{p:"school-dwight-seoul.html",n:"드와이트 외국인학교 (Dwight School Seoul)",r:"서울 마포 상암",c:"IB(PYP·MYP·DP)",g:"journal-dwight-seoul-ib-continuum.html"},
+{p:"school-apis-seoul.html",n:"아시아퍼시픽국제외국인학교 (Asia Pacific International School, APIS)",r:"서울 노원",c:"미국식·PBL",g:"journal-apis-admission-eligibility.html"},
+{p:"school-kkfs-seoul.html",n:"한국켄트외국인학교 (Korea Kent Foreign School, KKFS)",r:"서울 광진",c:"미국식",g:"journal-kkfs-admission-checklist.html"},
+{p:"school-gvcs.html",n:"글로벌선진학교 (Global Vision Christian School, GVCS)",r:"충북 음성·경북 문경",c:"미국식 기숙"},
+{p:"school-chadwick-songdo.html",n:"채드윅 송도국제학교 (Chadwick International)",r:"인천 송도",c:"IB",g:"journal-chadwick-admission-prep.html"},
+{p:"school-cds-cheongna.html",n:"청라달튼외국인학교 (Cheongna Dalton School)",r:"인천 청라",c:"미국식·AP"},
+{p:"school-gsis-suwon.html",n:"경기수원외국인학교 (Gyeonggi Suwon International School, GSIS)",r:"경기 수원",c:"IB(PYP·MYP·DP)",g:"journal-gsis-admission-test.html"},
+{p:"school-tcis-daejeon.html",n:"대전외국인학교 (Taejon Christian International School, TCIS)",r:"대전",c:"IB(PYP·MYP·DP)",g:"journal-tcis-math-myp-dp.html"},
+{p:"school-nlcs-jeju.html",n:"NLCS 제주 (North London Collegiate School Jeju)",r:"제주 영어교육도시",c:"영국계·IGCSE(Y10-11)·IB DP(Y12-13)",g:"journal-nlcs-jeju-alevel-math.html"},
+{p:"school-bha-jeju.html",n:"브랭섬홀아시아 (Branksome Hall Asia, BHA)",r:"제주 영어교육도시",c:"IB",g:"journal-bha-ib-math-aa-ai.html"},
+{p:"school-kis-jeju.html",n:"한국국제학교 제주 (Korea International School Jeju, KIS Jeju)",r:"제주 영어교육도시",c:"미국식·AP",g:"journal-kis-jeju-admission.html"},
+{p:"school-sja-jeju.html",n:"세인트존스베리아카데미 제주 (St. Johnsbury Academy Jeju, SJA)",r:"제주 영어교육도시",c:"미국식"},
+{p:"school-bfs-busan.html",n:"부산외국인학교 (Busan Foreign School, BFS)",r:"부산 해운대",c:"미국식·AP",g:"journal-bfs-admission-priority.html"},
+{p:"school-bifs-busan.html",n:"부산국제외국인학교 (International School of Busan, ISB, BIFS)",r:"부산 기장",c:"IB"},
+{p:"school-dis-daegu.html",n:"대구국제학교 (Daegu International School, DIS)",r:"대구",c:"미국식·AP",g:"journal-dis-daegu-admission.html"},
+{p:"school-gis-gwangju.html",n:"광주국제외국인학교 (Gwangju International School, GIS, 옛 광주외국인학교)",r:"광주",c:"미국식",g:"journal-gis-admission-rd-zone.html"},
 {n:"전주화산외국인학교 (Jeonju Hwasan Foreign School)",r:"전북 전주",c:"미국식"},
-{n:"경남국제외국인학교 (Gyeongnam International Foreign School, GIFS)",r:"경남 사천",c:"IB(PYP·MYP·DP)",g:"journal-gyeongnam-international-admission.html"},
-{n:"서울독일학교 (Deutsche Schule Seoul International, DSSI)",r:"서울 용산",c:"독일계·아비투어",g:"journal-dssi-abitur-english.html"},
-{n:"서울프랑스학교 (Lycée Français de Séoul, LFS)",r:"서울 서초",c:"프랑스계·SIA(미국식 영어트랙)",g:"journal-lfs-sia-english-track.html"},
+{p:"school-gifs-sacheon.html",n:"경남국제외국인학교 (Gyeongnam International Foreign School, GIFS)",r:"경남 사천",c:"IB(PYP·MYP·DP)",g:"journal-gyeongnam-international-admission.html"},
+{p:"school-dssi-seoul.html",n:"서울독일학교 (Deutsche Schule Seoul International, DSSI)",r:"서울 용산",c:"독일계·아비투어",g:"journal-dssi-abitur-english.html"},
+{p:"school-lfs-seoul.html",n:"서울프랑스학교 (Lycée Français de Séoul, LFS)",r:"서울 서초",c:"프랑스계·SIA(미국식 영어트랙)",g:"journal-lfs-sia-english-track.html"},
 {n:"서울일본인학교 (Seoul Japanese School)",r:"서울 마포",c:"일본"},
 {n:"국제크리스천학교 (International Christian School, ICS)",r:"경기 평택",c:"미국식"},
 {n:"험프리스 미국인고등학교 (Humphreys High School, DoDEA)",r:"경기 평택",c:"미국식(DoDEA)"},
-{n:"청심국제중·고등학교 (Cheongshim International Academy)",r:"경기 가평",c:"영어몰입·유학준비"},
+{p:"school-cheongshim-gapyeong.html",n:"청심국제중·고등학교 (Cheongshim International Academy)",r:"경기 가평",c:"영어몰입·유학준비"},
 {n:"오산 아메리칸 고등학교 (Osan American High School, DoDEA)",r:"경기 평택 오산공군기지",c:"미국식(DoDEA)"},
 {n:"대구 아메리칸 스쿨 (Daegu American School, DoDEA)",r:"대구 남구 캠프워커",c:"미국식(DoDEA)"},
 {n:"부산일본인학교 (Busan Japanese School)",r:"부산",c:"일본"},
@@ -40,6 +40,13 @@ var KR_SCHOOLS=[
 {n:"인천화교중산중·고등학교 (Incheon Overseas Chinese Jungsan School)",r:"인천 중구",c:"화교·중국계"},
 {n:"부산화교중·고등학교 (Busan Overseas Chinese School)",r:"부산 동구",c:"화교·중국계"},
 {n:"재한몽골학교 (Mongolian School in Korea)",r:"서울 광진구",c:"몽골·다문화"},
+{p:"school-seoul-intl-hs.html",n:"서울국제고등학교 (서울국제고)",r:"서울 종로구",c:"국제고·국내 교육과정"},
+{p:"school-goyang-intl-hs.html",n:"고양국제고등학교 (고양국제고)",r:"경기 고양 일산동구",c:"국제고·국내 교육과정"},
+{p:"school-incheon-intl-hs.html",n:"인천국제고등학교 (인천국제고)",r:"인천 영종",c:"국제고·국내 교육과정"},
+{p:"school-sejong-intl-hs.html",n:"세종국제고등학교 (세종국제고)",r:"세종 아름동",c:"국제고·국내 교육과정"},
+{p:"school-busan-intl-hs.html",n:"부산국제고등학교 (부산국제고)",r:"부산 부산진구",c:"국제고·국내 교육과정"},
+{p:"school-dongtan-intl-hs.html",n:"동탄국제고등학교 (동탄국제고)",r:"경기 화성 동탄",c:"국제고·국내 교육과정·IB DP"},
+{p:"school-spps-seoul.html",n:"세인트폴 서울 (St. Paul Preparatory Seoul, SPPS)",r:"서울 서초",c:"미국식·등록 학원(국내 학력 미인정)"}
 ];
 var INTL_SCHOOLS=[
 {n:"필립스 엑서터 아카데미 (Phillips Exeter Academy)",r:"미국 보딩스쿨",c:"미국식·AP"},
@@ -516,12 +523,13 @@ function renderList() {
     return norm(s.r + ' ' + s.n + ' ' + s.c + ' ' + (s.j || '')).indexOf(q) !== -1;
   }).slice(0, 40);
   if (!filtered.length) {
-    $results.innerHTML = '<div class="fr-none">검색 결과가 없어요. 카톡·전화로 학교명을 알려주시면 대응 여부를 확인해 드립니다.</div>';
+    $results.innerHTML = '<div class="fr-none">검색 결과가 없어요. 카톡으로 학교명을 알려주시면 대응 여부를 확인해 드립니다.</div>';
     $results.className = 'finder-results show';
     return;
   }
   $results.innerHTML = filtered.map(function (s, i) {
     var tag = (s.j && s.j.indexOf('주재원') >= 0) ? ' <span class="fr-tag">주재원</span>' : '';
+    if (s.p) return '<a class="fr-page" href="' + s.p + '"><b>' + s.r.split(' ')[0] + '</b> · ' + s.n + tag + ' <span class="fr-go">학교 페이지 →</span></a>';
     return '<button type="button" data-i="' + i + '"><b>' + s.r.split(' ')[0] + '</b> · ' + s.n + tag + '</button>';
   }).join('');
   $results.className = 'finder-results show';
@@ -536,8 +544,8 @@ function showDetail(i) {
     (s.j ? '<div class="fd-block"><b>다니는 학생</b><p>' + s.j + '입니다.</p></div>' : '') +
     '<div class="fd-block"><b>학교 특징</b><p>' + s.n + '은(는) ' + s.r + '의 ' + s.c + ' 과정 학교입니다. 수업과 평가가 영어로 진행되고 진도가 빠르기 때문에, 영어 실력과 기초 개념이 탄탄해야 잘 따라갈 수 있습니다. 부족한 부분은 국제학교 전담 교사의 1:1 수업으로 그때그때 메우는 학생이 많습니다.</p></div>' +
     '<div class="fd-block"><b>수학 준비</b><p>Algebra·Geometry 기초가 탄탄해야 ' + cm + ' 수학(Pre-Calculus·Calculus 등)으로 자연스럽게 이어집니다. 영어 용어와 서술형 답안을 함께 잡는 것이 핵심입니다.</p></div>' +
-    '<div class="fd-block"><b>영어 준비</b><p>원서 리딩, 에세이 라이팅·첨삭, 학술 토론을 체계적으로 관리하면 내신과 시험에서 차이가 큽니다. 회화는 되는데 성적이 안 나오는 경우 적응 단계부터 1:1로 돕습니다.</p></div>' +
-    '<div class="fd-block"><b>입학 준비</b><p>입학은 영어 시험 + 수학 배치고사 + 인터뷰 + 에세이가 핵심입니다. 학교별 전형에 맞춰 에세이 첨삭과 영어 인터뷰를 1:1로 준비하면 합격 가능성이 올라갑니다. (iTEP SLATE·SSAT 등 공인 영어시험 대비 포함)</p></div>' +
+    '<div class="fd-block"><b>영어 준비</b><p>원서 리딩, 에세이 라이팅, 학술 토론을 체계적으로 관리하면 내신과 시험에서 차이가 큽니다. 회화는 되는데 성적이 안 나오는 경우 적응 단계부터 1:1로 돕습니다.</p></div>' +
+    '<div class="fd-block"><b>입학 준비</b><p>입학은 영어 시험 + 수학 배치고사 + 인터뷰 + 에세이가 핵심입니다. 학교별 전형에 맞춰 영어 인터뷰와 에세이 쓰기 연습을 1:1로 준비합니다. (iTEP SLATE·SSAT 등 공인 영어시험 대비 포함)</p></div>' +
     (s.g ? '<div class="fd-block"><a href="' + s.g + '">' + s.n.split(' (')[0] + ' 학제·과목 가이드 자세히 보기 →</a></div>' : '') +
     '<a class="fd-cta" href="index.html#lead">' + s.n.split(' (')[0] + ' 무료 상담 신청 →</a>';
   $detail.className = 'finder-detail show';
